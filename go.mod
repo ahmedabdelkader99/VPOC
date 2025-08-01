@@ -4,12 +4,12 @@ go 1.23.0
 
 toolchain go1.24.2
 
-replace github.com/ahmedabdelkader99/goVPOC => "/home/aake/Ahmad /eldelta/ED-terrafform/goVPOC"
+replace github.com/ahmedabdelkader99/goVPOC => /home/aake/Ahmad /eldelta/ED-terrafform/goVPOC
 
 require (
 	github.com/ahmedabdelkader99/goEldelta v0.0.0-20250519140134-81c884e26314
 	github.com/hashicorp/terraform-plugin-docs v0.17.0
-	github.com/hashicorp/terraform-plugin-framework v1.15.0
+	github.com/hashicorp/terraform-plugin-framework v1.15.1
 	github.com/hashicorp/terraform-plugin-framework-timeouts v0.4.1
 	github.com/hashicorp/terraform-plugin-go v0.28.0
 	github.com/hashicorp/terraform-plugin-log v0.9.0
