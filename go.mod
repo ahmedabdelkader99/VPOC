@@ -1,10 +1,10 @@
 module github.com/vpsie/terraform-provider-vpsie
 
-go 1.23.0
+go 1.24.0
 
 toolchain go1.24.2
 
-replace github.com/ahmedabdelkader99/goVPOC => "/home/aake/Ahmad /eldelta/ED-terrafform/goVPOC"
+replace github.com/ahmedabdelkader99/goVPOC => /home/aake/Ahmad /eldelta/ED-terrafform/goVPOC
 
 require (
 	github.com/ahmedabdelkader99/goEldelta v0.0.0-20250519140134-81c884e26314
@@ -14,7 +14,7 @@ require (
 	github.com/hashicorp/terraform-plugin-go v0.28.0
 	github.com/hashicorp/terraform-plugin-log v0.9.0
 	github.com/hashicorp/terraform-plugin-testing v1.13.2
-	golang.org/x/oauth2 v0.30.0
+	golang.org/x/oauth2 v0.32.0
 )
 
 require (
